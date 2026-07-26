@@ -1,0 +1,1566 @@
+{
+  "car": {
+    "uk": "/kɑː/",
+    "us": "/kɑr/"
+  },
+  "hello": {
+    "uk": "/həˈləʊ/",
+    "us": "/həˈloʊ/"
+  },
+  "welcome": {
+    "uk": "/ˈwɛlkəm/",
+    "us": "/ˈwɛlkəm/"
+  },
+  "home": {
+    "uk": "/(h)əʊm/",
+    "us": "/hoʊm/"
+  },
+  "time": {
+    "uk": "/tɑem/",
+    "us": "/taɪm/"
+  },
+  "care": {
+    "uk": "/kɛə/",
+    "us": "/ke(ə)r/"
+  },
+  "ber": {
+    "uk": "/bɛə/",
+    "us": "/bɛə/"
+  },
+  "what": {
+    "uk": "/wɒt/",
+    "us": "/[wʌɾ]/"
+  },
+  "are": {
+    "uk": "/ɛə/",
+    "us": "/ɛər/"
+  },
+  "you": {
+    "uk": "/juː/",
+    "us": "/jə/"
+  },
+  "doing": {
+    "uk": "/ˈduːɪŋ/",
+    "us": "/ˈduːɪŋ/"
+  },
+  "do": {
+    "uk": "/dʉː/",
+    "us": "/du/"
+  },
+  "often": {
+    "uk": "/ˈɑf(t)ən/",
+    "us": "/ˈɔf(t)ən/"
+  },
+  "go": {
+    "uk": "/ɡəʉ/",
+    "us": "/ɡoʊ/"
+  },
+  "to": {
+    "uk": "/tʉː/",
+    "us": "/tuː/"
+  },
+  "travel": {
+    "uk": "/ˈtrævəl/",
+    "us": "/ˈtrævəl/"
+  },
+  "means": {
+    "uk": "/miːnz/",
+    "us": "/miːnz/"
+  },
+  "of": {
+    "uk": "/ɔv/",
+    "us": "/ə/"
+  },
+  "transportation": {
+    "uk": "/trænspɔːˈteɪʃən/",
+    "us": "/trænspɚˈteɪʃən/"
+  },
+  "did": {
+    "uk": "/dɪd/",
+    "us": "/dɪd/"
+  },
+  "hear": {
+    "uk": "/hɪə(r)/",
+    "us": "/hɪr/"
+  },
+  "which": {
+    "uk": "/wɪt͡ʃ/",
+    "us": "/wɪt͡ʃ/"
+  },
+  "day": {
+    "uk": "/deɪ/",
+    "us": "/deɪ/"
+  },
+  "is": {
+    "uk": "/ɪz/",
+    "us": "/ɪz/"
+  },
+  "the": {
+    "uk": "/ði/",
+    "us": "/ði/"
+  },
+  "carnival": {
+    "uk": "/kɑrnəˈvɑl/",
+    "us": "/kɑrnəˈvɑl/"
+  },
+  "taking": {
+    "uk": "/ˈteɪkɪŋ/",
+    "us": "/ˈteɪkɪŋ/"
+  },
+  "place": {
+    "uk": "/pleɪs/",
+    "us": "/pleɪs/"
+  },
+  "this": {
+    "uk": "/ðəs/",
+    "us": "/ðəs/"
+  },
+  "year": {
+    "uk": "/jɪə/",
+    "us": "/jɪr/"
+  },
+  "where": {
+    "uk": "/wɛə(r)/",
+    "us": "/wɛər/"
+  },
+  "girl's": {
+    "uk": "/gərlz/",
+    "us": "/gərlz/"
+  },
+  "hat": {
+    "uk": "/[hat]/",
+    "us": "/hæt/"
+  },
+  "mum": {
+    "uk": "/mʌm/",
+    "us": "/mʌm/"
+  },
+  "where's": {
+    "uk": "/wɛrz/",
+    "us": "/wɛrz/"
+  },
+  "your": {
+    "uk": "/jʊr/",
+    "us": "/jʊr/"
+  },
+  "new": {
+    "uk": "/njuː/",
+    "us": "/n(j)u/"
+  },
+  "sally": {
+    "uk": "/ˈsæli/",
+    "us": "/ˈsæli/"
+  },
+  "i": {
+    "uk": "/aɪ/",
+    "us": "/aɪ/"
+  },
+  "hope": {
+    "uk": "/həʊp/",
+    "us": "/hoʊp/"
+  },
+  "haven't": {
+    "uk": "/ˈhævənt/",
+    "us": "/ˈhævənt/"
+  },
+  "left": {
+    "uk": "/lɛft/",
+    "us": "/lɛft/"
+  },
+  "it": {
+    "uk": "/ɪt/",
+    "us": "/ɪt/"
+  },
+  "on": {
+    "uk": "/ɒn/",
+    "us": "/ɔn/"
+  },
+  "school": {
+    "uk": "/skuːl/",
+    "us": "/skuːl/"
+  },
+  "bus": {
+    "uk": "/bɐs/",
+    "us": "/bʌs/"
+  },
+  "don't": {
+    "uk": "/dəʊnt/",
+    "us": "/doʊnt/"
+  },
+  "worry": {
+    "uk": "/ˈwɒri/",
+    "us": "/ˈwɝri/"
+  },
+  "put": {
+    "uk": "/pʊt/",
+    "us": "/pʊt/"
+  },
+  "in": {
+    "uk": "/ɪn/",
+    "us": "/ɪn/"
+  },
+  "my": {
+    "uk": "/mi/",
+    "us": "/mi/"
+  },
+  "bag": {
+    "uk": "/ˈbæːɡ/",
+    "us": "/ˈbeɪɡ/"
+  },
+  "because": {
+    "uk": "/bɪˈkɒz/",
+    "us": "/biˈkɔz/"
+  },
+  "was": {
+    "uk": "/wɑz/",
+    "us": "/wɑz/"
+  },
+  "too": {
+    "uk": "/tuː/",
+    "us": "/tu/"
+  },
+  "hot": {
+    "uk": "/hɒt/",
+    "us": "/hɑt/"
+  },
+  "sure": {
+    "uk": "/ʃoː/",
+    "us": "/ʃɔr/"
+  },
+  "can't": {
+    "uk": "/kænt/",
+    "us": "/kænt/"
+  },
+  "see": {
+    "uk": "/siː/",
+    "us": "/siː/"
+  },
+  "there": {
+    "uk": "/ðɛə(r)/",
+    "us": "/ðɛər/"
+  },
+  "probably": {
+    "uk": "/ˈprɒbli/",
+    "us": "/ˈprɑbli/"
+  },
+  "dropped": {
+    "uk": "/drɒpt/",
+    "us": "/drɑpt/"
+  },
+  "road": {
+    "uk": "/rəʊd/",
+    "us": "/roʊd/"
+  },
+  "somewhere": {
+    "uk": "/ˈsʌm.hweːr/",
+    "us": "/ˈsʌm.wɛr/"
+  },
+  "oh": {
+    "uk": "/əʊ/",
+    "us": "/oʊ/"
+  },
+  "here": {
+    "uk": "/hɪə(r)/",
+    "us": "/hɪr/"
+  },
+  "hanging": {
+    "uk": "/ˈhæŋɪŋ/",
+    "us": "/ˈhæŋɪŋ/"
+  },
+  "hall": {
+    "uk": "/hɔːl/",
+    "us": "/hɔl/"
+  },
+  "forgot": {
+    "uk": "/fəˈɡɒt/",
+    "us": "/fɚˈɡɑt/"
+  },
+  "take": {
+    "uk": "/teɪk/",
+    "us": "/teɪk/"
+  },
+  "morning": {
+    "uk": "/ˈmɔːnɪŋ/",
+    "us": "/ˈmɔrnɪŋ/"
+  },
+  "dish": {
+    "uk": "/dɪʃ/",
+    "us": "/dɪʃ/"
+  },
+  "mark": {
+    "uk": "/mɑrk/",
+    "us": "/mɑrk/"
+  },
+  "cook": {
+    "uk": "/kuːk/",
+    "us": "/kuːk/"
+  },
+  "competition": {
+    "uk": "/ˌkɒmpəˈtɪʃən/",
+    "us": "/ˌkɑːmpəˈtɪʃən/"
+  },
+  "woman": {
+    "uk": "/ˈwʊmən/",
+    "us": "/ˈwʊmən/"
+  },
+  "so": {
+    "uk": "/səʊ/",
+    "us": "/soʊ/"
+  },
+  "you've": {
+    "uk": "/juv/",
+    "us": "/juv/"
+  },
+  "won": {
+    "uk": "/wʌn/",
+    "us": "/wʌn/"
+  },
+  "teenage": {
+    "uk": "/ˈtiːnɪd͡ʒ/",
+    "us": "/ˈtiːnɪd͡ʒ/"
+  },
+  "chef": {
+    "uk": "/ʃɛf/",
+    "us": "/ʃɛf/"
+  },
+  "congratulations": {
+    "uk": "/kənˌɡrad͡ʒəˈleɪʃ(ə)nz/",
+    "us": "/kənˌɡræd͡ʒəˈleɪʃ(ə)nz/"
+  },
+  "thanks": {
+    "uk": "/θæŋks/",
+    "us": "/θæŋks/"
+  },
+  "choose": {
+    "uk": "/t͡ʃuːz/",
+    "us": "/t͡ʃuːz/"
+  },
+  "whether": {
+    "uk": "/ˈwɛðə(r)/",
+    "us": "/ˈwɛðə(r)/"
+  },
+  "a": {
+    "uk": "/æɪ/",
+    "us": "/eɪ/"
+  },
+  "meat": {
+    "uk": "/miːt/",
+    "us": "/mit/"
+  },
+  "fish": {
+    "uk": "/fɪʃ/",
+    "us": "/fɪʃ/"
+  },
+  "or": {
+    "uk": "/ɔː(r)/",
+    "us": "/ɔr/"
+  },
+  "vegetarian": {
+    "uk": "/vɛd͡ʒɪˈtɛəri.ən/",
+    "us": "/vɛd͡ʒɪˈtɛri.ən/"
+  },
+  "book": {
+    "uk": "/buːk/",
+    "us": "/buːk/"
+  },
+  "now": {
+    "uk": "/naʊ/",
+    "us": "/naʊ/"
+  },
+  "girl": {
+    "uk": "/ɡɵːl/",
+    "us": "/ɡɝl/"
+  },
+  "excuse": {
+    "uk": "/ɪkˈskjuz/",
+    "us": "/ɪkˈskjuz/"
+  },
+  "me": {
+    "uk": "/miː/",
+    "us": "/mi/"
+  },
+  "think": {
+    "uk": "/θɪŋk/",
+    "us": "/θɪŋk/"
+  },
+  "table": {
+    "uk": "/ˈteɪbəl/",
+    "us": "/ˈteɪbəl/"
+  },
+  "have": {
+    "uk": "/hæv/",
+    "us": "/hæv/"
+  },
+  "seen": {
+    "uk": "/ˈsiːn/",
+    "us": "/ˈsiːn/"
+  },
+  "man": {
+    "uk": "/mæn/",
+    "us": "/mæn/"
+  },
+  "yes": {
+    "uk": "/jɛs/",
+    "us": "/jɛs/"
+  },
+  "took": {
+    "uk": "/tuːk/",
+    "us": "/tuːk/"
+  },
+  "inside": {
+    "uk": "/ɪnˈsaɪd/",
+    "us": "/ɪnˈsaɪd/"
+  },
+  "with": {
+    "uk": "/wɪθ/",
+    "us": "/wɪθ/"
+  },
+  "empty": {
+    "uk": "/ˈɛmpti/",
+    "us": "/ˈɛmpti/"
+  },
+  "glass": {
+    "uk": "/ɡlɑːs/",
+    "us": "/ɡlæs/"
+  },
+  "when": {
+    "uk": "/wɛn/",
+    "us": "/wɛn/"
+  },
+  "cleared": {
+    "uk": "/klɪəd/",
+    "us": "/klɪrd/"
+  },
+  "gave": {
+    "uk": "/ɡeɪv/",
+    "us": "/ɡeɪv/"
+  },
+  "manager": {
+    "uk": "/ˈmæn.ɪ.dʒə/",
+    "us": "/ˈmæn.ɪ.dʒɚ/"
+  },
+  "who": {
+    "uk": "/huː/",
+    "us": "/huː/"
+  },
+  "other": {
+    "uk": "/ʊðə/",
+    "us": "/ˈʌðɚ/"
+  },
+  "lost": {
+    "uk": "/lɒst/",
+    "us": "/lɔst/"
+  },
+  "property": {
+    "uk": "/ˈprɒp.ət.i/",
+    "us": "/ˈprɑp.ɚt.i/"
+  },
+  "he": {
+    "uk": "/hi/",
+    "us": "/hi/"
+  },
+  "keeps": {
+    "uk": "/kips/",
+    "us": "/kips/"
+  },
+  "all": {
+    "uk": "/ɔl/",
+    "us": "/ɔl/"
+  },
+  "drawer": {
+    "uk": "/drɔr/",
+    "us": "/drɔr/"
+  },
+  "his": {
+    "uk": "/hɪz/",
+    "us": "/hɪz/"
+  },
+  "desk": {
+    "uk": "/dɛsk/",
+    "us": "/dɛsk/"
+  },
+  "he's": {
+    "uk": "/hiz/",
+    "us": "/hiz/"
+  },
+  "phone": {
+    "uk": "/foʊn/",
+    "us": "/foʊn/"
+  },
+  "why": {
+    "uk": "/waɪ/",
+    "us": "/waɪ/"
+  },
+  "he'll": {
+    "uk": "/hil/",
+    "us": "/hil/"
+  },
+  "be": {
+    "uk": "/bi/",
+    "us": "/bi/"
+  },
+  "finished": {
+    "uk": "/ˈfɪnɪʃt/",
+    "us": "/ˈfɪnɪʃt/"
+  },
+  "minute": {
+    "uk": "/ˈmɪnət/",
+    "us": "/ˈmɪnət/"
+  },
+  "lives": {
+    "uk": "/lɪvz/",
+    "us": "/lɪvz/"
+  },
+  "josh": {
+    "uk": "/ʤɑʃ/",
+    "us": "/ʤɑʃ/"
+  },
+  "house": {
+    "uk": "/haʊs/",
+    "us": "/hʌʊs/"
+  },
+  "does": {
+    "uk": "/dɪz/",
+    "us": "/dɪz/"
+  },
+  "seem": {
+    "uk": "/siːm/",
+    "us": "/siːm/"
+  },
+  "sister's": {
+    "uk": "/ˈsɪstərz/",
+    "us": "/ˈsɪstərz/"
+  },
+  "not": {
+    "uk": "/nɒt/",
+    "us": "/nɑt/"
+  },
+  "really": {
+    "uk": "/ˈrɪəli/",
+    "us": "/ˈri.əli/"
+  },
+  "grandmother's": {
+    "uk": "/ˈgrændˌməðərz/",
+    "us": "/ˈgrændˌməðərz/"
+  },
+  "moved": {
+    "uk": "/muːvd/",
+    "us": "/muːvd/"
+  },
+  "into": {
+    "uk": "/ˈɪn.tuː/",
+    "us": "/ˈɪn.tu/"
+  },
+  "her": {
+    "uk": "/ə(r)/",
+    "us": "/ɚ/"
+  },
+  "room": {
+    "uk": "/ruːm/",
+    "us": "/rum/"
+  },
+  "and": {
+    "uk": "/ənd/",
+    "us": "/ənd/"
+  },
+  "she": {
+    "uk": "/ʃiː/",
+    "us": "/ʃi/"
+  },
+  "doesn't": {
+    "uk": "/ˈdəzənt/",
+    "us": "/ˈdəzənt/"
+  },
+  "out": {
+    "uk": "/æɔt/",
+    "us": "/aʊt/"
+  },
+  "much": {
+    "uk": "/mʌt͡ʃ/",
+    "us": "/mʌt͡ʃ/"
+  },
+  "it's": {
+    "uk": "/ɪts/",
+    "us": "/ɪts/"
+  },
+  "nice": {
+    "uk": "/naɪs/",
+    "us": "/naɪs/"
+  },
+  "having": {
+    "uk": "/ˈhævɪŋ/",
+    "us": "/ˈhævɪŋ/"
+  },
+  "dad": {
+    "uk": "/dæd/",
+    "us": "/dæd/"
+  },
+  "never": {
+    "uk": "/ˈnɛv.ə(r)/",
+    "us": "/ˈnɛ.vɚ/"
+  },
+  "comes": {
+    "uk": "/kʌmz/",
+    "us": "/kʌmz/"
+  },
+  "until": {
+    "uk": "/ənˈtɪl/",
+    "us": "/ənˈtɪl/"
+  },
+  "later": {
+    "uk": "/ˈleɪtə/",
+    "us": "/ˈleɪtɚ/"
+  },
+  "if": {
+    "uk": "/ɪf/",
+    "us": "/ɪf/"
+  },
+  "mum's": {
+    "uk": "/məmz/",
+    "us": "/məmz/"
+  },
+  "for": {
+    "uk": "/fər/",
+    "us": "/fər/"
+  },
+  "evening": {
+    "uk": "/ˈivnɪŋ/",
+    "us": "/ˈivnɪŋ/"
+  },
+  "grandma": {
+    "uk": "/ˈɡrænmɑː/",
+    "us": "/ˈɡrænmɑː/"
+  },
+  "cooks": {
+    "uk": "/kʊks/",
+    "us": "/kʊks/"
+  },
+  "supper": {
+    "uk": "/ˈsəpər/",
+    "us": "/ˈsəpər/"
+  },
+  "ball": {
+    "uk": "/bɔːl/",
+    "us": "/bɔːl/"
+  },
+  "monkey": {
+    "uk": "/ˈmʌŋki/",
+    "us": "/ˈmʌŋki/"
+  },
+  "lion": {
+    "uk": "/ˈlaɪən/",
+    "us": "/ˈlaɪən/"
+  },
+  "apple": {
+    "uk": "/ˈæp.əl/",
+    "us": "/ˈæp.əl/"
+  },
+  "change": {
+    "uk": "/tʃeɪndʒ/",
+    "us": "/tʃeɪndʒ/"
+  },
+  "date": {
+    "uk": "/deɪt/",
+    "us": "/deɪt/"
+  },
+  "meeting": {
+    "uk": "/ˈmiːtɪŋ/",
+    "us": "/ˈmitɪŋ/"
+  },
+  "at": {
+    "uk": "/æt/",
+    "us": "/æt/"
+  },
+  "an": {
+    "uk": "/æn/",
+    "us": "/æn/"
+  },
+  "earlier": {
+    "uk": "/ˈɜː.lɪə/",
+    "us": "/ˈɝliɚ/"
+  },
+  "say": {
+    "uk": "/seɪ/",
+    "us": "/seɪ/"
+  },
+  "that": {
+    "uk": "/ˈðæt/",
+    "us": "/ˈd̪æt/"
+  },
+  "will": {
+    "uk": "/wɪl/",
+    "us": "/wɪl/"
+  },
+  "happen": {
+    "uk": "/ˈhæpən/",
+    "us": "/ˈhæpən/"
+  },
+  "decide": {
+    "uk": "/dɪˈsaɪd/",
+    "us": "/dɪˈsaɪd/"
+  },
+  "turn": {
+    "uk": "/tɜːn/",
+    "us": "/tɝn/"
+  },
+  "right": {
+    "uk": "/ˈraɪt/",
+    "us": "/ˈraɪt/"
+  },
+  "straight": {
+    "uk": "/streɪt/",
+    "us": "/streɪt/"
+  },
+  "down": {
+    "uk": "/daʊn/",
+    "us": "/daʊn/"
+  },
+  "someone": {
+    "uk": "/ˈsʌmwʌn/",
+    "us": "/ˈsʌmwʌn/"
+  },
+  "starts": {
+    "uk": "/stɑrts/",
+    "us": "/stɑrts/"
+  },
+  "business": {
+    "uk": "/ˈbɪd.nəs/",
+    "us": "/ˈbɪd.nəs/"
+  },
+  "many": {
+    "uk": "/ˈmæni/",
+    "us": "/ˈmɛni/"
+  },
+  "already": {
+    "uk": "/ɑlˈrɛdi/",
+    "us": "/ɔlˈrɛdi/"
+  },
+  "officially": {
+    "uk": "/əˈfɪʃəli/",
+    "us": "/əˈfɪʃəli/"
+  },
+  "recognised": {
+    "uk": "/ˈrɛkəgˌnaɪzd/",
+    "us": "/ˈrɛkəgˌnaɪzd/"
+  },
+  "accepted": {
+    "uk": "/æk.ˈsɛp.tɪd/",
+    "us": "/æk.ˈsɛp.tɪd/"
+  },
+  "far": {
+    "uk": "/fɑː/",
+    "us": "/fɑr/"
+  },
+  "away": {
+    "uk": "/əˈweɪ/",
+    "us": "/əˈweɪ/"
+  },
+  "from": {
+    "uk": "/frɒm/",
+    "us": "/frʌm/"
+  },
+  "towns": {
+    "uk": "/taʊnz/",
+    "us": "/taʊnz/"
+  },
+  "populated": {
+    "uk": "/ˈpɑpjəˌleɪtəd/",
+    "us": "/ˈpɑpjəˌleɪtəd/"
+  },
+  "places": {
+    "uk": "/ˈpleɪsɪz/",
+    "us": "/ˈpleɪsɪz/"
+  },
+  "eight": {
+    "uk": "/eɪt/",
+    "us": "/eɪt/"
+  },
+  "o'clock": {
+    "uk": "/əʊˈklɒk/",
+    "us": "/oʊˈklɑk/"
+  },
+  "seven": {
+    "uk": "/ˈsɛv.ən/",
+    "us": "/ˈsɛv.ən/"
+  },
+  "thirty": {
+    "uk": "/ˈθɜːti/",
+    "us": "/ˈθɝti/"
+  },
+  "main": {
+    "uk": "/meɪn/",
+    "us": "/meɪn/"
+  },
+  "programmer": {
+    "uk": "/ˈprəʊɡræmə/",
+    "us": "/ˈproʊɡræmɚ/"
+  },
+  "person": {
+    "uk": "/ˈpɜːsən/",
+    "us": "/ˈpɝsən/"
+  },
+  "works": {
+    "uk": "/wɜːks/",
+    "us": "/wɝks/"
+  },
+  "job": {
+    "uk": "/d͡ʒɒb/",
+    "us": "/d͡ʒɑb/"
+  },
+  "get": {
+    "uk": "/ɡɛt/",
+    "us": "/ɡɛt/"
+  },
+  "experience": {
+    "uk": "/ɪkˈspɪə.rɪəns/",
+    "us": "/ɪkˈspɪr.i.əns/"
+  },
+  "whale": {
+    "uk": "/weɪl/",
+    "us": "/weɪl/"
+  },
+  "chicken": {
+    "uk": "/ˈt͡ʃɪkɪn/",
+    "us": "/ˈt͡ʃɪkɪn/"
+  },
+  "robot": {
+    "uk": "/ˈroʊbət/",
+    "us": "/ˈroʊbɑt/"
+  },
+  "clock": {
+    "uk": "/klɒk/",
+    "us": "/klɑk/"
+  },
+  "elephant": {
+    "uk": "/ˈɛləfənt/",
+    "us": "/ˈɛləfənt/"
+  },
+  "mountain": {
+    "uk": "/ˈmaʊntɪn/",
+    "us": "/ˈmaʊntn̩/"
+  },
+  "exercise": {
+    "uk": "/ˈɛk.sə.saɪz/",
+    "us": "/ˈɛk.sɚ.saɪz/"
+  },
+  "although": {
+    "uk": "/ɔːlˈðəʊ/",
+    "us": "/ɑlˈðoʊ/"
+  },
+  "raining": {
+    "uk": "/ˈreɪnɪŋ/",
+    "us": "/ˈreɪnɪŋ/"
+  },
+  "we": {
+    "uk": "/wiː/",
+    "us": "/wi/"
+  },
+  "went": {
+    "uk": "/went/",
+    "us": "/wɛnt/"
+  },
+  "outside": {
+    "uk": "/ˈaʊtˈsaɪd/",
+    "us": "/ˈaʊtˈsaɪd/"
+  },
+  "free": {
+    "uk": "/friː/",
+    "us": "/friː/"
+  },
+  "usually": {
+    "uk": "/ˈjuːʒju(ə)li/",
+    "us": "/ˈjuːʒ(ʊə)li/"
+  },
+  "eat": {
+    "uk": "/iːt/",
+    "us": "/it/"
+  },
+  "breakfast": {
+    "uk": "/ˈbrɛkfəst/",
+    "us": "/ˈbrɛkfəst/"
+  },
+  "before": {
+    "uk": "/bɪˈfɔː/",
+    "us": "/biˈfɔr/"
+  },
+  "going": {
+    "uk": "/ˈɡəʊɪŋ/",
+    "us": "/ˈɡoʊɪŋ/"
+  },
+  "visited": {
+    "uk": "/ˈvɪzɪtɪd/",
+    "us": "/ˈvɪzɪtɪd/"
+  },
+  "museum": {
+    "uk": "/mjuːˈziːəm/",
+    "us": "/mjuˈzi.əm/"
+  },
+  "yesterday": {
+    "uk": "/ˈjɛstədeɪ/",
+    "us": "/ˈjɛstɚdeɪ/"
+  },
+  "game": {
+    "uk": "/ɡeɪm/",
+    "us": "/ɡeɪm/"
+  },
+  "sheep": {
+    "uk": "/ʃiːp/",
+    "us": "/ʃip/"
+  },
+  "live": {
+    "uk": "/lɪv/",
+    "us": "/lɪv/"
+  },
+  "technology": {
+    "uk": "/tɛkˈnɒlədʒi/",
+    "us": "/tɛkˈnɑlədʒi/"
+  },
+  "one": {
+    "uk": "/wan/",
+    "us": "/wʌn/"
+  },
+  "they": {
+    "uk": "/ðeɪ/",
+    "us": "/ðeɪ/"
+  },
+  "jane": {
+    "uk": "/dʒeɪn/",
+    "us": "/dʒeɪn/"
+  },
+  "half": {
+    "uk": "/hɑːf/",
+    "us": "/hɑːf/"
+  },
+  "past": {
+    "uk": "/pɑːst/",
+    "us": "/pæst/"
+  },
+  "restaurant": {
+    "uk": "/ˈrɛs.t(ə).r(ə)nt/",
+    "us": "/ˈrɛs.t(ə).rənt/"
+  },
+  "told": {
+    "uk": "/tɔʊld/",
+    "us": "/toʊld/"
+  },
+  "wait": {
+    "uk": "/weɪt/",
+    "us": "/weɪt/"
+  },
+  "know": {
+    "uk": "/nəʊ/",
+    "us": "/noʊ/"
+  },
+  "but": {
+    "uk": "/bʊt/",
+    "us": "/bʌt/"
+  },
+  "said": {
+    "uk": "/sɛd/",
+    "us": "/sɛd/"
+  },
+  "she'd": {
+    "uk": "/ʃid/",
+    "us": "/ʃid/"
+  },
+  "prefer": {
+    "uk": "/prɪˈfɜː/",
+    "us": "/prɪˈfɝ/"
+  },
+  "meet": {
+    "uk": "/miːt/",
+    "us": "/mit/"
+  },
+  "us": {
+    "uk": "/əs/",
+    "us": "/əs/"
+  },
+  "girls": {
+    "uk": "/ɡɜːlz/",
+    "us": "/ɡɝlz/"
+  },
+  "park": {
+    "uk": "/[paːk]/",
+    "us": "/[paːk]/"
+  },
+  "ok": {
+    "uk": "/ˈoʊˈkeɪ/",
+    "us": "/ˈoʊˈkeɪ/"
+  },
+  "by": {
+    "uk": "/baɪ/",
+    "us": "/baɪ/"
+  },
+  "entrance": {
+    "uk": "/ˈɛn.trəns/",
+    "us": "/ˈɛn.trəns/"
+  },
+  "no": {
+    "uk": "/nəʊ/",
+    "us": "/noʊ/"
+  },
+  "ice": {
+    "uk": "/[ʌɪs]/",
+    "us": "/aɪs/"
+  },
+  "cream": {
+    "uk": "/kriːm/",
+    "us": "/kriːm/"
+  },
+  "kiosk": {
+    "uk": "/ˈkiːˌɒsk/",
+    "us": "/ˈkiˌɑsk/"
+  },
+  "lake": {
+    "uk": "/leɪk/",
+    "us": "/leɪk/"
+  },
+  "chair": {
+    "uk": "/t͡ʃɛə(r)/",
+    "us": "/t͡ʃɛər/"
+  },
+  "want": {
+    "uk": "/wɒnt/",
+    "us": "/wɑnt/"
+  },
+  "good": {
+    "uk": "/ɡʊ(d)/",
+    "us": "/[ɡɪ̈d]/"
+  },
+  "afternoon": {
+    "uk": "/ˌɑːf.tə.ˈnuːn/",
+    "us": "/ˌæf.tɚ.ˈnun/"
+  },
+  "can": {
+    "uk": "/ˈkæn/",
+    "us": "/ˈkæn/"
+  },
+  "show": {
+    "uk": "/ʃəʊ/",
+    "us": "/ʃoʊ/"
+  },
+  "office": {
+    "uk": "/ˈɑfɪs/",
+    "us": "/ˈɔfɪs/"
+  },
+  "chairs": {
+    "uk": "/t͡ʃɛəz/",
+    "us": "/t͡ʃɛrz/"
+  },
+  "i'm": {
+    "uk": "/əm/",
+    "us": "/əm/"
+  },
+  "looking": {
+    "uk": "/ˈlʊkɪŋ/",
+    "us": "/ˈlʊkɪŋ/"
+  },
+  "something": {
+    "uk": "/ˈsamθɪŋ/",
+    "us": "/ˈsʌmθɪŋ/"
+  },
+  "high": {
+    "uk": "/haɪ/",
+    "us": "/haɪ/"
+  },
+  "back": {
+    "uk": "/bæk/",
+    "us": "/bæk/"
+  },
+  "arms": {
+    "uk": "/ɑːmz/",
+    "us": "/ɑrmz/"
+  },
+  "photograph": {
+    "uk": "/ˈfəʊ.tə.ˌɡrɑːf/",
+    "us": "/ˈfoʊ.tə.ˌɡræf/"
+  },
+  "like": {
+    "uk": "/laɪk/",
+    "us": "/laɪk/"
+  },
+  "disappointed": {
+    "uk": "/ˌdɪsəˈpɔɪntɪd/",
+    "us": "/ˌdɪsəˈpɔɪntɪd/"
+  },
+  "holiday": {
+    "uk": "/ˈhɒlɪdeɪ/",
+    "us": "/ˈhɑləˌdeɪ/"
+  },
+  "photos": {
+    "uk": "/ˈfoʊˌtoʊz/",
+    "us": "/ˈfoʊˌtoʊz/"
+  },
+  "only": {
+    "uk": "/ˈəʊn.li/",
+    "us": "/ˈoʊn.li/"
+  },
+  "standing": {
+    "uk": "/ˈstændɪŋ/",
+    "us": "/ˈstændɪŋ/"
+  },
+  "together": {
+    "uk": "/təˈɡɛð.ə(r)/",
+    "us": "/təˈɡɛðɚ/"
+  },
+  "beach": {
+    "uk": "/biːt͡ʃ/",
+    "us": "/bit͡ʃ/"
+  },
+  "learning": {
+    "uk": "/ˈlɜːnɪŋ/",
+    "us": "/ˈlɝnɪŋ/"
+  },
+  "development": {
+    "uk": "/dɪˈvɛləpmənt/",
+    "us": "/dɪˈvɛləpmənt/"
+  },
+  "human": {
+    "uk": "/ˈhjuː.mən/",
+    "us": "/ˈ(h)ju.mən/"
+  },
+  "resources": {
+    "uk": "/rɨˈzɔrsɨz/",
+    "us": "/rɨˈzɔrsɨz/"
+  },
+  "noodles": {
+    "uk": "/ˈnuːd(ə)lz/",
+    "us": "/ˈnuːd(ə)lz/"
+  },
+  "ordered": {
+    "uk": "/ˈɔːdəd/",
+    "us": "/ˈɔrdɚd/"
+  },
+  "sandwich": {
+    "uk": "/ˈsæmwɪd͡ʒ/",
+    "us": "/ˈsæmˌwɪt͡ʃ/"
+  },
+  "orange": {
+    "uk": "/ˈɔrɪ̈nd͡ʒ/",
+    "us": "/ˈɒrɨn(d)ʒ/"
+  },
+  "juice": {
+    "uk": "/d͡ʒuːs/",
+    "us": "/d͡ʒus/"
+  },
+  "i'd": {
+    "uk": "/aɪd/",
+    "us": "/aɪd/"
+  },
+  "bowl": {
+    "uk": "/bəʊɫ/",
+    "us": "/boʊɫ/"
+  },
+  "soup": {
+    "uk": "/suːp/",
+    "us": "/sup/"
+  },
+  "our": {
+    "uk": "/ɑr/",
+    "us": "/ɑr/"
+  },
+  "english": {
+    "uk": "/ˈɪŋ.ɡlɪʃ/",
+    "us": "/ˈɪŋ.ɡlɪʃ/"
+  },
+  "class": {
+    "uk": "/klas/",
+    "us": "/kleəs/"
+  },
+  "father": {
+    "uk": "/ˈfɑːðə(r)/",
+    "us": "/ˈfɑðɚ/"
+  },
+  "hospital": {
+    "uk": "/ˈhɒs.pɪ.tl̩/",
+    "us": "/ˈhɑs.pɪ.tl̩/"
+  },
+  "should": {
+    "uk": "/ʃʊd/",
+    "us": "/ʃəd/"
+  },
+  "drink": {
+    "uk": "/drɪŋk/",
+    "us": "/drɪŋk/"
+  },
+  "more": {
+    "uk": "/ˈmɔː/",
+    "us": "/ˈmɔr/"
+  },
+  "water": {
+    "uk": "/ˈwɔːtə/",
+    "us": "/ˈwɔtər/"
+  },
+  "laptop": {
+    "uk": "/ˈlæp.tɒp/",
+    "us": "/ˈlæp.tɑp/"
+  },
+  "very": {
+    "uk": "/ˈvɛri/",
+    "us": "/ˈvɛri/"
+  },
+  "fast": {
+    "uk": "/fæst/",
+    "us": "/fæst/"
+  },
+  "tom": {
+    "uk": "/tɒm/",
+    "us": "/tɑm/"
+  },
+  "plays": {
+    "uk": "/pleɪz/",
+    "us": "/pleɪz/"
+  },
+  "football": {
+    "uk": "/[fʷʊʔt̚bɑɫ]/",
+    "us": "/[fʷʊʔt̚bɑɫ]/"
+  },
+  "every": {
+    "uk": "/ˈɛvəri/",
+    "us": "/ˈɛvəri/"
+  },
+  "weekend": {
+    "uk": "/wiːˈkɛnd/",
+    "us": "/ˈwiˌkɛnd/"
+  },
+  "enjoy": {
+    "uk": "/ənˈd͡ʒɔɪ/",
+    "us": "/ənˈd͡ʒɔɪ/"
+  },
+  "listening": {
+    "uk": "/ˈlɪs.nɪŋ/",
+    "us": "/ˈlɪs.nɪŋ/"
+  },
+  "pop": {
+    "uk": "/pɒp/",
+    "us": "/pɑp/"
+  },
+  "music": {
+    "uk": "/ˈmjuːzɪk/",
+    "us": "/ˈmjuzɪk/"
+  },
+  "watched": {
+    "uk": "/wɒtʃt/",
+    "us": "/wɑtʃt/"
+  },
+  "comedy": {
+    "uk": "/ˈkɒmədi/",
+    "us": "/ˈkɑmədi/"
+  },
+  "last": {
+    "uk": "/last/",
+    "us": "/læst/"
+  },
+  "night": {
+    "uk": "/naɪt/",
+    "us": "/naɪt/"
+  },
+  "researchers": {
+    "uk": "/ˈrisərʧərz/",
+    "us": "/ˈrisərʧərz/"
+  },
+  "found": {
+    "uk": "/faʊnd/",
+    "us": "/faʊnd/"
+  },
+  "getting": {
+    "uk": "/[ˈɡɛɾɪŋ]/",
+    "us": "/[ˈɡɛɾɪŋ]/"
+  },
+  "enough": {
+    "uk": "/iˈnʌf/",
+    "us": "/iˈnʌf/"
+  },
+  "sleep": {
+    "uk": "/sliːp/",
+    "us": "/slip/"
+  },
+  "significantly": {
+    "uk": "/sɪgˈnɪfɪkəntli/",
+    "us": "/sɪgˈnɪfɪkəntli/"
+  },
+  "improves": {
+    "uk": "/ˌɪmˈpruvz/",
+    "us": "/ˌɪmˈpruvz/"
+  },
+  "memory": {
+    "uk": "/ˈmɛm(ə)ri/",
+    "us": "/ˈmɛm(ə)ri/"
+  },
+  "concentration": {
+    "uk": "/ˌkɒnsənˈtreɪʃən/",
+    "us": "/ˌkɑnsənˈtreɪʃən/"
+  },
+  "adults": {
+    "uk": "/ˈædʌlts/",
+    "us": "/əˈdʌlts/"
+  },
+  "generally": {
+    "uk": "/d͡ʒɛn.ər.ə.li/",
+    "us": "/d͡ʒɛn.ər.ə.li/"
+  },
+  "advised": {
+    "uk": "/ədˈvaɪzd/",
+    "us": "/ədˈvaɪzd/"
+  },
+  "between": {
+    "uk": "/bɪˈtwiːn/",
+    "us": "/bəˈtwin/"
+  },
+  "nine": {
+    "uk": "/naɪn/",
+    "us": "/naɪn/"
+  },
+  "hours": {
+    "uk": "/ˈaʊɚz/",
+    "us": "/ˈaʊɚz/"
+  },
+  "each": {
+    "uk": "/iːt͡ʃ/",
+    "us": "/it͡ʃ/"
+  },
+  "people": {
+    "uk": "/ˈpiːpəl/",
+    "us": "/ˈpipl̩/"
+  },
+  "sacrifice": {
+    "uk": "/ˈsækrɪfaɪs/",
+    "us": "/ˈsækrɪfaɪs/"
+  },
+  "finish": {
+    "uk": "/ˈfɪnɪʃ/",
+    "us": "/ˈfɪnɪʃ/"
+  },
+  "work": {
+    "uk": "/wɜːk/",
+    "us": "/wəik/"
+  },
+  "regularly": {
+    "uk": "/ˈrɛɡjəli/",
+    "us": "/ˈrɛɡjəlɚli/"
+  },
+  "may": {
+    "uk": "/meɪ/",
+    "us": "/meɪ/"
+  },
+  "reduce": {
+    "uk": "/rɪˈdjuːs/",
+    "us": "/rɪˈduːs/"
+  },
+  "productivity": {
+    "uk": "/ˌprɒdʌkˈtɪvəti/",
+    "us": "/ˌproʊdʌkˈtɪvəti/"
+  },
+  "rather": {
+    "uk": "/ˈrɑːðə/",
+    "us": "/ˈræðɚ/"
+  },
+  "than": {
+    "uk": "/ðæn/",
+    "us": "/ðn̩/"
+  },
+  "increase": {
+    "uk": "/ˌɪnˈkris/",
+    "us": "/ˌɪnˈkris/"
+  },
+  "artificial": {
+    "uk": "/ɑː(r)təˈfɪʃəl/",
+    "us": "/ɑː(r)təˈfɪʃəl/"
+  },
+  "intelligence": {
+    "uk": "/ɪnˈtɛl.ɪ.d͡ʒəns/",
+    "us": "/ɪnˈtɛl.ɪ.d͡ʒəns/"
+  },
+  "has": {
+    "uk": "/həz/",
+    "us": "/həz/"
+  },
+  "transformed": {
+    "uk": "/trænsˈfɔrmd/",
+    "us": "/trænsˈfɔrmd/"
+  },
+  "educational": {
+    "uk": "/ˌɛdʒʊˈkeɪʃənəl/",
+    "us": "/ˌɛdʒʊˈkeɪʃənəl/"
+  },
+  "landscape": {
+    "uk": "/ˈlandskeɪp/",
+    "us": "/ˈlandskeɪp/"
+  },
+  "recent": {
+    "uk": "/ˈriːsənt/",
+    "us": "/ˈriːsənt/"
+  },
+  "years": {
+    "uk": "/ji.ə(r)z/",
+    "us": "/ji.ə(r)z/"
+  },
+  "replacing": {
+    "uk": "/rɪˈpleɪsɪŋ/",
+    "us": "/rɪˈpleɪsɪŋ/"
+  },
+  "teachers": {
+    "uk": "/ˈtiːt͡ʃəz/",
+    "us": "/ˈtit͡ʃɚz/"
+  },
+  "ai": {
+    "uk": "/ˈɑ.i/",
+    "us": "/ˈɑ.i/"
+  },
+  "become": {
+    "uk": "/bəˈkʊm/",
+    "us": "/biˈkʌm/"
+  },
+  "valuable": {
+    "uk": "/ˈvæljuəbl̩/",
+    "us": "/ˈvæljuəbl̩/"
+  },
+  "tool": {
+    "uk": "/tuːl/",
+    "us": "/tuːl/"
+  },
+  "enhancing": {
+    "uk": "/ɛnˈhænsɪŋ/",
+    "us": "/ɛnˈhænsɪŋ/"
+  },
+  "personalized": {
+    "uk": "/ˈpərsənəˌlaɪzd/",
+    "us": "/ˈpərsənəˌlaɪzd/"
+  },
+  "analyzing": {
+    "uk": "/ˈænəˌlaɪzɪŋ/",
+    "us": "/ˈænəˌlaɪzɪŋ/"
+  },
+  "students'": {
+    "uk": "/ˈstudənts'/",
+    "us": "/ˈstudənts'/"
+  },
+  "performance": {
+    "uk": "/[pə.ˈfɔː.məns]/",
+    "us": "/[pɚ.ˈfɔr.məns]/"
+  },
+  "intelligent": {
+    "uk": "/ɪnˈtɛlɪd͡ʒənt/",
+    "us": "/ɪnˈtɛlɪd͡ʒənt/"
+  },
+  "systems": {
+    "uk": "/ˈsɪstəmz/",
+    "us": "/ˈsɪstəmz/"
+  },
+  "identify": {
+    "uk": "/aɪˈdɛn.tɪ.faɪ/",
+    "us": "/aɪˈdɛn.tɪ.faɪ/"
+  },
+  "gaps": {
+    "uk": "/ɡæps/",
+    "us": "/ɡæps/"
+  },
+  "recommend": {
+    "uk": "/rɛkəˈmɛnd/",
+    "us": "/rɛkəˈmɛnd/"
+  },
+  "appropriate": {
+    "uk": "/əˈproʊpriˌeɪt/",
+    "us": "/əˈproʊpriˌeɪt/"
+  },
+  "materials": {
+    "uk": "/məˈtɪərɪəlz/",
+    "us": "/məˈtɪri.əlz/"
+  },
+  "however": {
+    "uk": "/ˌhaʊˈɛvər/",
+    "us": "/ˌhaʊˈɛvər/"
+  },
+  "caution": {
+    "uk": "/ˈkɔʃən/",
+    "us": "/ˈkɔʃən/"
+  },
+  "excessive": {
+    "uk": "/ɪkˈsɛsɪv/",
+    "us": "/ɪkˈsɛsɪv/"
+  },
+  "dependence": {
+    "uk": "/dɪˈpɛndəns/",
+    "us": "/dɪˈpɛndəns/"
+  },
+  "discourage": {
+    "uk": "/dɪsˈkʌrɪd͡ʒ/",
+    "us": "/dɪsˈkɝɪd͡ʒ/"
+  },
+  "critical": {
+    "uk": "/ˈkrɪtɪkəl/",
+    "us": "/ˈkrɪtɪkəl/"
+  },
+  "thinking": {
+    "uk": "/ˈθɪŋkɪŋ/",
+    "us": "/ˈθɪŋkɪŋ/"
+  },
+  "creativity": {
+    "uk": "/ˌkrieɪˈtɪvəti/",
+    "us": "/ˌkrieɪˈtɪvəti/"
+  },
+  "therefore": {
+    "uk": "/ˈðɛrˌfɔr/",
+    "us": "/ˈðɛrˌfɔr/"
+  },
+  "institutions": {
+    "uk": "/ˌɪnstɪˈtuʃənz/",
+    "us": "/ˌɪnstɪˈtuʃənz/"
+  },
+  "integrate": {
+    "uk": "/ˈɪnəˌgreɪt/",
+    "us": "/ˈɪnəˌgreɪt/"
+  },
+  "carefully": {
+    "uk": "/ˈkɛːfli/",
+    "us": "/ˈkɛrfli/"
+  },
+  "while": {
+    "uk": "/waɪl/",
+    "us": "/waɪl/"
+  },
+  "ensuring": {
+    "uk": "/ɪnˈʃʊrɪŋ/",
+    "us": "/ɪnˈʃʊrɪŋ/"
+  },
+  "students": {
+    "uk": "/ˈstudənts/",
+    "us": "/ˈstudənts/"
+  },
+  "continue": {
+    "uk": "/kənˈtɪnju/",
+    "us": "/kənˈtɪnju/"
+  },
+  "develop": {
+    "uk": "/dɪˈvɛləp/",
+    "us": "/dɪˈvɛləp/"
+  },
+  "independent": {
+    "uk": "/ˌɪndɪˈpɛndənt/",
+    "us": "/ˌɪndɪˈpɛndənt/"
+  },
+  "problem": {
+    "uk": "/ˈprɑbləm/",
+    "us": "/ˈprɑbləm/"
+  },
+  "solving": {
+    "uk": "/ˈsɑlvɪŋ/",
+    "us": "/ˈsɑlvɪŋ/"
+  },
+  "skills": {
+    "uk": "/skɪlz/",
+    "us": "/skɪlz/"
+  },
+  "effective": {
+    "uk": "/əˈfɛktɪv/",
+    "us": "/əˈfɛktɪv/"
+  },
+  "communication": {
+    "uk": "/kəmˌjunəˈkeɪʃən/",
+    "us": "/kəmˌjunəˈkeɪʃən/"
+  },
+  "abilities": {
+    "uk": "/əˈbɪləˌtiz/",
+    "us": "/əˈbɪləˌtiz/"
+  }
+}

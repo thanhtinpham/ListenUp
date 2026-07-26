@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+jinja2
+gTTS
+edge-tts
+eng_to_ipa
+python-multipart
+google-generativeai
+
